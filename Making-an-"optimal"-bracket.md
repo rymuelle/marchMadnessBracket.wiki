@@ -12,7 +12,7 @@ TeamRankings provides a rating as a single number that allows for simple simulat
 
 Instead of using a gaussian CDF, I use a logistics like function, 1/(1+(2*e)^(-(rating1-rating2)/11.7)), as it very closely simulates a normal CDF and is analytical, making it much easier to use in some cases. 
 
-** Logistic-like curve with 9.5 width (see note below)**
+**Logistic-like curve with 9.5 width (see note below)**
 
 ![Logistic-like curve.](https://github.com/rymuelle/marchMadnessBracket/blob/main/notebooks/output/logisitics_curve.png?raw=true)
 
