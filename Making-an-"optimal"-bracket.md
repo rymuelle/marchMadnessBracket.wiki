@@ -15,6 +15,13 @@ Instead of using a gaussian CDF, I use a logistics like function, 1/(1+(2*e)^(-(
 
 ![Logistic-like curve.](https://github.com/rymuelle/marchMadnessBracket/blob/main/notebooks/output/logisitics_curve.png?raw=true)
 
+**vs Normal CDF**
+
+![Logistic-like curve.](https://github.com/rymuelle/marchMadnessBracket/blob/main/notebooks/output/norm_v_logistic.png?raw=true
+)
+
+
+
 
 I, uh, accidentally used the "absolute error" figure of ~9.5 however for my official bracket, resulting in my simulated bracket picking the favorite to win slightly more often than actually expected. This is corrected, but I can't change my bracket :(. The resulting values are based on the 9.5 spread uncertainty, as this is just a hobby and I need to spend more time writing physics than redoing this haha. Either way, the results are similar, even if the picks are different. 
 
