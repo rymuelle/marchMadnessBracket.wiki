@@ -6,7 +6,7 @@ The goal of this approach is not to predict which teams were most likely to get 
 
 # Simulating march madness outcomes
 
-Lots of dedicated work has been done to most accurately simulate potential march madness outcomes, usually in the form of creating more and more accurate models for team strength. While this is an interesting problem, I chose a time efficient a reliable approach for simulating brackets and borrowed [TeamRankings](https://www.teamrankings.com/ncb/) power rankings as they perform well on [PredictionTracker](https://www.thepredictiontracker.com/bbresults.php) and are publicly available. 
+Lots of dedicated work has been done to most accurately simulate potential march madness outcomes, usually in the form of creating more and more accurate models for team strength. While this is an interesting problem, I chose a time efficient and reliable approach for simulating brackets and borrowed [TeamRankings](https://www.teamrankings.com/ncb/) power rankings as they perform well on [PredictionTracker](https://www.thepredictiontracker.com/bbresults.php) and are publicly available. 
 
 **Top rated TeamRankings tournament teams**
 
