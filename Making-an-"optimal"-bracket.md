@@ -162,10 +162,15 @@ Probably the most interesting thing is to actually pit computer vs computer howe
 ## Text representation of round winners for "corrected" spread uncertainty:
 
 [['Gonzaga','Oklahoma','Creighton','Virginia','USC','Kansas','Oregon','Iowa','Michigan','LSU','Colorado','Florida St.','MSU/UCLA','Texas','Connecticut','Alabama','Baylor','Wisconsin','Villanova','Purdue','Texas Tech','Arkansas','Florida','Ohio St.','Illinois','Georgia Tech','Tennessee','Oklahoma St.','SDSU','West Virginia','Rutgers','Houston'],
+
  ['Gonzaga','Virginia','Kansas','Iowa','Michigan','Florida St.','Texas','Alabama','Baylor','Villanova','Texas Tech','Ohio St.','Illinois','Tennessee','West Virginia','Houston'],
+
  ['Gonzaga','Iowa','Michigan','Alabama','Baylor','Ohio St.','Illinois','Houston'],
+
  ['Iowa', 'Michigan', 'Baylor', 'Houston'],
+
  ['Iowa', 'Baylor'],
+
  ['Baylor']]
 
 Functionally, this is quite similar to the bracket with a 9.5 uncertainty, but it picks Houston over Illinois for the final 4. 
