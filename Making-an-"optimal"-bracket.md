@@ -124,9 +124,9 @@ Finally, we can make a bracket!
 
 I use a genetic algorithm to pick my optimal bracket. The "genetics" for a bracket were represented by a 63 bits (number of games). One boolean value indicated an upset per the computer rankings, the other indicated the favorite wins. 
 
-I then simulated a bracket pool with 20 human players and 50 computer players (since the mailing list went out to 40ish people at the LPC, and I figured the end bracket would be of that order). One epoch featured 100 simulated realistic brackets, and the number of times each computer bracket scored higher than all the human brackets were tallied. 
+I then simulated a bracket pool with 20 human players and 50 computer players (since the mailing list went out to 40ish people at the LPC, and I figured the end bracket would be of that order). One epoch featured 100 simulated realistic brackets, and the number of times each computer bracket scored higher than all the human brackets were tallied, as this represents a situation where the computer bracket won the pool. 
 
-Scoring of brackets was then determined by number of wins, with average score multiplied by 10^-3 added in as a tie breaker, and a small "gradient" to walk up in the cases where starting brackets had no wins at all. This allows the algorithm to be weakly starting position agnostic. It can even be trained from an all "anti-chalk", aka all upsets, computer bracket population situation successfully which normally would be statistically to impossible in a reasonable amount of time as no small amount of  changes will result in a win. 
+Scoring of brackets was then determined by number of wins, with average score, by [march madness scoring rules](https://www.printyourbrackets.com/bracket-scoring.html), multiplied by 10^-3 added in as a tie breaker, and a small "gradient" to walk up in the cases where starting brackets had no wins at all. This allows the algorithm to be weakly starting position agnostic. It can even be trained from an all "anti-chalk", aka all upsets, computer bracket population situation successfully which normally would be statistically to impossible in a reasonable amount of time as no small amount of  changes will result in a win. 
 
 **Training from anti-chalk:**
 
