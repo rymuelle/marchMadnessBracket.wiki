@@ -12,6 +12,7 @@ TeamRankings provides a rating as a single number that allows for simple simulat
 
 Instead of using a gaussian CDF, I use a logistics like function, 1/(1+(2*e)^(-(rating1-rating2)/11.7)), as it very closely simulates a normal CDF and is analytical, making it much easier to use in some cases. 
 
+** Logistic-like curve with 9.5 width (see note below)**
 
 ![Logistic-like curve.](https://github.com/rymuelle/marchMadnessBracket/blob/main/notebooks/output/logisitics_curve.png?raw=true)
 
@@ -23,7 +24,7 @@ Instead of using a gaussian CDF, I use a logistics like function, 1/(1+(2*e)^(-(
 
 
 
-I, uh, accidentally used the "absolute error" figure of ~9.5 however for my official bracket, resulting in my simulated bracket picking the favorite to win slightly more often than actually expected. This is corrected, but I can't change my bracket :(. The resulting values are based on the 9.5 spread uncertainty, as this is just a hobby and I need to spend more time writing physics than redoing this haha. Either way, the results are similar, even if the picks are different. 
+**Note:** I, uh, accidentally used the "absolute error" figure of ~9.5 however for my official bracket, resulting in my simulated bracket picking the favorite to win slightly more often than actually expected. This is corrected, but I can't change my bracket :(. The resulting values are based on the 9.5 spread uncertainty, as this is just a hobby and I need to spend more time writing physics than redoing this haha. Either way, the results are similar, even if the picks are different. 
 
 
 Team| Rating
