@@ -24,7 +24,7 @@ Gonzaga|25.9
  Kansas|17.1
 
 
-TeamRankings provides a rating as a single number that allows for simple simulations of future matchups. The top ten rankings in the tournament are shown below. For example, to simulation Gonzaga vs Kansas, we can simply subtract Kansas's rating from Gonzaga's rating and get an expected spread (25.9-17.1=8.8). That is, we expect Gonzaga to win by about 9 points. The prediction tracker reports that Gonzaga's predictions have a mean square error of 137.697, or a standard deviation of ~11.7. We can then use this with a normal distribution pdf centered around zero to find an inferred probability for each score result, and therefore a probability for each game outcome. 
+TeamRankings provides a rating as a single number that allows for simple simulations of future matchups. The top ten rankings in the tournament are shown above. For example, to simulation Gonzaga vs Kansas, we can simply subtract Kansas's rating from Gonzaga's rating and get an expected spread (25.9-17.1=8.8). That is, we expect Gonzaga to win by about 9 points. The prediction tracker reports that Gonzaga's predictions have a mean square error of 137.697, or a standard deviation of ~11.7. We can then use this with a normal distribution pdf centered around zero to find an inferred probability for each score result, and therefore a probability for each game outcome. 
 
 Instead of using a gaussian CDF, I use a logistics like function, 1/(1+(2*e)^(-(rating1-rating2)/11.7)), as it very closely simulates a normal CDF and is analytical, making it much easier to use in some cases. 
 
